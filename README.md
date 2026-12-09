@@ -12,7 +12,8 @@ Building intelligent software powered by AI, Autonomous Workflows, and Modern We
 
 <p align="center">
   <a href="https://github.com/wasee1m"><img src="https://img.shields.io/github/followers/wasee1m?label=Follow&style=for-the-badge&color=238636&logo=github" alt="GitHub Followers" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/waseemalsis"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://wasee1m.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-fcee09?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
 </p>
 
 </div>
@@ -62,7 +63,9 @@ I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learn
 - Full-Stack Web & Mobile Architecture
 - Freelance & Technical Collaborations
 
-Reach out via [LinkedIn](https://linkedin.com) or open an issue/discussion here on GitHub.
+🌐 See my work: [wasee1m.github.io/portfolio](https://wasee1m.github.io/portfolio/)
+
+Reach out via [LinkedIn](https://linkedin.com/in/waseemalsis) or open an issue/discussion here on GitHub.
 
 ---
 
