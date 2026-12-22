@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Waseem Alsees
+# Hi 👋, I'm Waseem Alses
 
 ### AI Engineer • Full-Stack Developer • LLM Agents • Computer Vision • Arabic NLP
 
@@ -8,7 +8,7 @@ B.Sc. in Artificial Intelligence (2025). I build LLM-powered agents, RAG pipelin
 
 <p align="center">
   <a href="https://github.com/wasee1m"><img src="https://img.shields.io/github/followers/wasee1m?label=Follow&style=for-the-badge&color=238636&logo=github" alt="GitHub Followers" /></a>
-  <a href="https://linkedin.com/in/waseemalsis"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/waseem-alses-337873454"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://wasee1m.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-fcee09?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
 </p>
 
@@ -88,7 +88,7 @@ Trained on 1,000+ dialogues and tested by 50+ users, reaching 85% intent recogni
 
 🌐 See my work: [wasee1m.github.io/portfolio](https://wasee1m.github.io/portfolio/)
 
-Reach out via [LinkedIn](https://linkedin.com/in/waseemalsis) or open an issue/discussion here on GitHub.
+Reach out via [LinkedIn](https://www.linkedin.com/in/waseem-alses-337873454) or open an issue/discussion here on GitHub.
 
 ---
 
